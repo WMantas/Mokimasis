@@ -1,7 +1,7 @@
 <?php
 echo "Versija 2";
 echo "Skaiciotuvas";
-
+echo "Nauja šaka";
 $a = 10;
 $b = 5;
 $veiksmas = 1; // 1 - sudetis, 2 - atimtis, 3 - daugyba, 4 - dalyba
