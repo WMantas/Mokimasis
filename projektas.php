@@ -4,7 +4,6 @@ echo "Skaiciotuvas";
 
 $a = 10;
 $b = 5;
-
 $veiksmas = 1; // 1 - sudetis, 2 - atimtis, 3 - daugyba, 4 - dalyba
 
 if ($veiksmas == 1) {
